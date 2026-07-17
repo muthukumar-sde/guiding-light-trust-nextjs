@@ -1,0 +1,107 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.stats {
+  position: relative;
+  z-index: 10;
+  margin-top: -80px;
+
+  @include respond-to(desktop) {
+    margin-top: -60px;
+  }
+}
+
+.stats-box {
+  background-color: $secondary-color;
+  background-image: url('/images/feature-counter-box-bg-image.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 16px;
+  padding: 60px 50px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+
+  @include respond-to(desktop) {
+    padding: 50px 40px;
+  }
+
+  @include respond-to(tablet) {
+    padding: 40px 30px;
+  }
+
+  @include respond-to(mobile) {
+    padding: 30px 20px;
+  }
+}
+
+.stats-item {
+  color: $white;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    
+    .stats-item__icon {
+      background-color: $white;
+      
+      svg {
+        color: $primary-color;
+      }
+    }
+  }
+
+  &__icon {
+    width: 48px;
+    height: 48px;
+    background-color: $primary-color;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+    transition: background-color 0.3s ease;
+
+    svg {
+      color: $white;
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+    }
+  }
+
+  &__number {
+    font-size: 2.8rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+    color: $white;
+
+    @include respond-to(desktop) {
+      font-size: 2.4rem;
+    }
+
+    @include respond-to(mobile) {
+      font-size: 2rem;
+    }
+  }
+
+  &__title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: $white;
+
+    @include respond-to(mobile) {
+      font-size: 1rem;
+    }
+  }
+
+  &__desc {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.6;
+    margin-bottom: 0;
+
+    @include respond-to(mobile) {
+      font-size: 0.85rem;
+    }
+  }
+}

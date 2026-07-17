@@ -1,0 +1,79 @@
+{
+  "siteName": "Guiding Light Trust",
+  "logo": "/images/logo.png",
+  "contact": {
+    "phone": "+1 234 567 890",
+    "email": "guidinglighttrust@gmail.com",
+    "address": "2-32 Mandhi, Krishnapuram Village, Nangamangalam Post, Gudipala Mandal, Chittoor District, Andhra Pradesh, India"
+  },
+  "social": [
+    { "platform": "FaFacebookF", "href": "#" },
+    { "platform": "FaXTwitter", "href": "#" },
+    { "platform": "FaInstagram", "href": "#" },
+    { "platform": "FaLinkedinIn", "href": "#" },
+    { "platform": "FaPinterestP", "href": "#" }
+  ],
+  "headerNav": [
+    { "label": "Home", "href": "/" },
+    {
+      "label": "About Us",
+      "href": "#" 
+    },
+    {
+      "label": "Services",
+      "href": "#",
+      "children": [
+        { "label": "Education and Skill development", "href": "/services/education" },
+        { "label": "Healthcare and sanitation", "href": "/services/healthcare" },
+        { "label": "Environmental sustainability", "href": "/services/environmental" },
+        {
+          "label": "Livelihood enhancement",
+          "href": "#",
+          "children": [
+            { "label": "Women's empowerment", "href": "/services/womens-empowerment" },
+            { "label": "Low cost houses", "href": "/services/low-cost-houses" },
+            { "label": "Creche programme", "href": "/services/creche-programme" }
+          ]
+        },
+        { "label": "Empowerment of persons", "href": "/services/empowerment" }
+      ]
+    },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footer": {
+    "description": "We are committed to creating positive change by supporting communities in need through education, healthcare, and essential services.",
+    "subscribeText": "Subscribe to receive updates about our latest campaigns, success stories, and ways you can help.",
+    "columns": [
+      {
+        "title": "Quick Links",
+        "links": [
+          { "label": "Home", "href": "/" },
+          { "label": "About Us", "href": "/about" },
+          { "label": "Services", "href": "/services" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          { "label": "Education & Skills", "href": "#" },
+          { "label": "Healthcare & Sanitation", "href": "#" },
+          { "label": "Environmental Sustainability", "href": "#" },
+          { "label": "Livelihood Enhancement", "href": "#" },
+          { "label": "Empowerment of Persons", "href": "#" }
+        ]
+      },
+      {
+        "title": "Support",
+        "links": [
+          { "label": "Help Center", "href": "#" },
+          { "label": "Terms & Conditions", "href": "/terms" },
+          { "label": "Privacy Policy", "href": "#" },
+          { "label": "Donation Policy", "href": "#" },
+          { "label": "Disclaimer", "href": "#" }
+        ]
+      }
+    ],
+    "copyright": "Copyright © 2026 All Rights Reserved."
+  }
+}

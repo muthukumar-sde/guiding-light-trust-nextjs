@@ -1,0 +1,145 @@
+@use '../styles/mixins' as *;
+@use '../styles/variables' as *;
+@use "sass:color";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: $font-family-base;
+  color: $text-color;
+  background-color: $white;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+.section-padding {
+  padding: $padding-section;
+
+  @include respond-to(desktop) {
+    padding: 60px 16px;
+  }
+
+  @include respond-to(tablet-sm) {
+    padding: 40px 12px;
+  }
+}
+
+
+
+
+.btn-primary {
+  background-color: $primary-color;
+  color: $white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.3s ease;
+  
+  &:hover {
+    background-color: color.adjust($primary-color, $lightness: -10%);
+  }
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: $secondary-color;
+  padding: 12px 24px;
+  border: 1px solid $secondary-color;
+  border-radius: 6px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: $secondary-color;
+    color: $white;
+  }
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+
+  .subtitle {
+    color: $primary-color;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    
+    &::before, &::after {
+      content: '';
+      display: inline-block;
+      width: 20px;
+      height: 2px;
+      background-color: $primary-color;
+    }
+  }
+
+  h2 {
+    color: $secondary-color;
+    font-size: $h2-size;
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 600px;
+  }
+}
+
+/* ── Micro-Interactions & Animations ─────────────────────── */
+button, .btn-primary, .btn-secondary, a {
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, color 0.3s ease, box-shadow 0.2s ease !important;
+}
+
+button:active, .btn-primary:active, .btn-secondary:active {
+  transform: scale(0.95) !important;
+}
+
+.services-card {
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.services-card:hover {
+  transform: translateY(-8px) scale(1.02) !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12) !important;
+}
+
+.img-zoom {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.img-zoom:hover, *:hover > .img-zoom {
+  transform: scale(1.08) !important;
+}

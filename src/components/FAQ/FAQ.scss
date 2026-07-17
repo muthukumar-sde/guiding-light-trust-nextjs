@@ -1,0 +1,126 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.faq {
+  background-color: #f9f9fa; // Matching the light gray background in the design
+
+  &-image {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+  }
+
+  &-content {
+    padding-left: 20px;
+
+    @include respond-to(desktop) {
+      padding-left: 0;
+    }
+
+    &__title {
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: $secondary-color;
+      line-height: 1.15;
+      margin-bottom: 40px;
+
+      @include respond-to(desktop) {
+        font-size: 2.4rem;
+      }
+
+      @include respond-to(tablet) {
+        font-size: 2rem;
+        margin-bottom: 30px;
+      }
+      
+      @include respond-to(mobile) {
+        font-size: 1.8rem;
+      }
+    }
+  }
+
+  &-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    &__item {
+      background-color: $white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+      transition: all 0.3s ease;
+
+      &.active {
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+      }
+    }
+
+    &__header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 22px 28px;
+      cursor: pointer;
+      user-select: none;
+
+      @include respond-to(tablet-sm) {
+        padding: 18px 20px;
+      }
+    }
+
+    &__question {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: $secondary-color;
+      margin: 0;
+      padding-right: 20px;
+
+      @include respond-to(tablet-sm) {
+        font-size: 0.95rem;
+      }
+    }
+
+    &__icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: $primary-color;
+      color: $white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+      font-size: 0.8rem;
+    }
+
+    &__body {
+      padding: 0 28px 24px;
+
+      @include respond-to(tablet-sm) {
+        padding: 0 20px 20px;
+      }
+    }
+
+    &__answer {
+      font-size: 0.95rem;
+      color: $text-color;
+      line-height: 1.6;
+      margin: 0;
+      padding-top: 16px; // Divider space
+      border-top: 1px solid #f0f0f0;
+
+      @include respond-to(tablet-sm) {
+        font-size: 0.9rem;
+      }
+    }
+  }
+}

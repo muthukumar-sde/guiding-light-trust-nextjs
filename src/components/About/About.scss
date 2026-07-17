@@ -1,0 +1,194 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.about {
+  background-color: #f9f9fa;
+  padding: 100px 0;
+
+  @include respond-to(desktop) {
+    padding: 70px 0;
+  }
+
+  @include respond-to(tablet-sm) {
+    padding: 50px 0;
+  }
+
+  &-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+
+    @include respond-to(desktop) {
+      flex-direction: column;
+      gap: 50px;
+    }
+  }
+
+  // Left: Images
+  &-image-section {
+    flex: 1;
+    position: relative;
+    width: 100%;
+    min-height: 550px;
+
+    @include respond-to(desktop) {
+      min-height: 450px;
+    }
+
+    @include respond-to(tablet) {
+      min-height: 380px;
+    }
+
+    @include respond-to(mobile) {
+      min-height: 300px;
+    }
+  }
+
+  &-image-main {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 80%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+
+    @include respond-to(mobile) {
+      width: 85%;
+      border-radius: 14px;
+    }
+  }
+
+  &-image-inset {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 50%;
+    height: 60%;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 8px solid #f9f9fa;
+    z-index: 2;
+
+    @include respond-to(mobile) {
+      width: 55%;
+      border-width: 5px;
+      border-radius: 14px;
+    }
+  }
+
+  // Right: Text
+  &-text {
+    flex: 1;
+
+    h2 {
+      font-size: 3rem;
+      color: $secondary-color;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      font-weight: 700;
+
+      @include respond-to(desktop) {
+        font-size: 2.5rem;
+      }
+
+      @include respond-to(tablet) {
+        font-size: 2.2rem;
+      }
+
+      @include respond-to(mobile) {
+        font-size: 1.8rem;
+      }
+    }
+
+    > p {
+      color: $text-color;
+      line-height: 1.7;
+      margin-bottom: 30px;
+      font-size: 1rem;
+
+      @include respond-to(mobile) {
+        font-size: 0.93rem;
+        margin-bottom: 20px;
+      }
+    }
+  }
+
+  &-features {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+
+    @include respond-to(tablet-sm) {
+      flex-direction: column;
+    }
+  }
+
+  &-feature-card {
+    background-color: $white;
+    border-radius: 20px;
+    padding: 28px 20px;
+    flex: 1;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+      
+      .about-feature-card__icon {
+        background-color: $secondary-color;
+      }
+    }
+
+    @include respond-to(mobile) {
+      padding: 22px 16px;
+      border-radius: 14px;
+    }
+
+    &__icon {
+      width: 50px;
+      height: 50px;
+      background-color: $primary-color;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      transition: background-color 0.3s ease;
+
+      @include respond-to(mobile) {
+        width: 44px;
+        height: 44px;
+      }
+
+      svg {
+        color: $white;
+        font-size: 1.4rem;
+      }
+    }
+
+    h4 {
+      color: $secondary-color;
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      font-weight: 700;
+
+      @include respond-to(mobile) {
+        font-size: 1rem;
+      }
+    }
+
+    p {
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      line-height: 1.5;
+      color: $text-color;
+
+      @include respond-to(mobile) {
+        font-size: 0.85rem;
+      }
+    }
+  }
+}

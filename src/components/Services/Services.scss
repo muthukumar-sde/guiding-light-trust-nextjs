@@ -1,0 +1,167 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.services {
+  background-color: $white;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ── Section Header ─────────────────────── */
+.services-header {
+  h2 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: $secondary-color;
+    line-height: 1.15;
+    margin: 0;
+
+    @include respond-to(desktop) {
+      font-size: 2.2rem;
+    }
+
+    @include respond-to(tablet) {
+      font-size: 2rem;
+    }
+
+    @include respond-to(mobile) {
+      font-size: 1.6rem;
+    }
+  }
+}
+
+/* ── Service Cards ──────────────────────── */
+.services-card {
+  background-color: #f5f5f5;
+  border-radius: 16px;
+  padding: 36px 32px 30px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+    
+    .services-card__icon {
+      background-color: $secondary-color;
+    }
+  }
+
+  @include respond-to(mobile) {
+    padding: 28px 22px 24px;
+    border-radius: 12px;
+  }
+
+  &__icon {
+    width: 52px;
+    height: 52px;
+    background-color: $primary-color;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease;
+
+    @include respond-to(mobile) {
+      width: 46px;
+      height: 46px;
+      margin-bottom: 22px;
+    }
+
+    svg {
+      color: $white;
+      font-size: 1.5rem;
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  &__title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: $secondary-color;
+    margin: 0;
+
+    @include respond-to(mobile) {
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+  }
+
+  &__image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+
+    @include respond-to(mobile) {
+      height: 180px;
+    }
+  }
+
+  &__desc {
+    font-size: 0.92rem;
+    color: #777;
+    line-height: 1.65;
+    flex: 1;
+    margin-bottom: 0;
+
+    @include respond-to(mobile) {
+      font-size: 0.87rem;
+      margin-bottom: 20px;
+    }
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: $secondary-color;
+    text-decoration: none;
+    transition: color 0.25s ease;
+    margin-top: auto;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+
+  &__arrow {
+    font-size: 1rem;
+    display: inline-flex;
+  }
+}
+
+/* ── Bottom Tagline ─────────────────────── */
+.services-tagline {
+  font-size: 0.95rem;
+  color: $text-color;
+  text-align: center;
+  margin: 0;
+
+  @include respond-to(mobile) {
+    font-size: 0.85rem;
+  }
+
+  &__phone {
+    color: $primary-color;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

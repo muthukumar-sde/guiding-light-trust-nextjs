@@ -1,0 +1,45 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.content-block-section {
+  background-color: $white;
+}
+
+.content-block__body {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.05rem;
+
+  h2, h3, h4, h5, h6 {
+    color: $secondary-color;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 20px;
+  }
+
+  h2 { font-size: 1.75rem; }
+  h3 { font-size: 1.5rem; }
+
+  p {
+    margin-bottom: 20px;
+  }
+
+  ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+    list-style-type: disc;
+
+    li {
+      margin-bottom: 10px;
+    }
+  }
+
+  a {
+    color: $primary-color;
+    text-decoration: underline;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+}

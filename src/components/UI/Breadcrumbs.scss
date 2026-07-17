@@ -1,0 +1,29 @@
+@use '../../styles/variables' as *;
+
+.breadcrumbs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+
+  &__link {
+    color: #666;
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $primary-color;
+    }
+  }
+
+  &__separator {
+    margin: 0 10px;
+    color: #aaa;
+  }
+
+  &__current {
+    color: $primary-color;
+  }
+}

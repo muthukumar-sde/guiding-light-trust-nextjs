@@ -1,0 +1,100 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.banner {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  background-image: url('/images/hero-bg-image.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  color: $white;
+  overflow: hidden;
+
+  @include respond-to(tablet) {
+    min-height: 70vh;
+  }
+
+  @include respond-to(mobile) {
+    min-height: 60vh;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    // Dark gradient left-to-right matching the image
+    background: linear-gradient(
+      to right,
+      rgba(10, 17, 30, 0.88) 40%,
+      rgba(10, 17, 30, 0.35) 75%,
+      rgba(10, 17, 30, 0.05) 100%
+    );
+    z-index: 0;
+
+    @include respond-to(tablet) {
+      background: rgba(10, 17, 30, 0.75);
+    }
+  }
+
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__content {
+    max-width: 580px;
+
+    @include respond-to(tablet) {
+      max-width: 100%;
+    }
+  }
+
+  &__heading {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    color: $white;
+
+    @include respond-to(desktop) {
+      font-size: 2.8rem;
+    }
+
+    @include respond-to(tablet) {
+      font-size: 2.2rem;
+      margin-bottom: 18px;
+    }
+
+    @include respond-to(mobile) {
+      font-size: 1.8rem;
+    }
+  }
+
+  &__desc {
+    font-size: 1rem;
+    line-height: 1.75;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 36px;
+    max-width: 480px;
+
+    @include respond-to(tablet) {
+      font-size: 0.92rem;
+      margin-bottom: 28px;
+      max-width: 100%;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    @include respond-to(mobile) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+  }
+}

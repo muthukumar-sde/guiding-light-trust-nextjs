@@ -1,0 +1,63 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.heading-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 100px;           // full pill
+  margin-bottom: 18px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+
+  @include respond-to(mobile) {
+    font-size: 0.75rem;
+    padding: 5px 12px;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+
+  &__dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: $primary-color;
+    flex-shrink: 0;
+  }
+
+  /* ── Light theme (grey/colored bg sections) ── */
+  &--light {
+    background-color: $white;
+    border: 1px solid #e8e8e8;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    color: $secondary-color;
+  }
+
+  /* ── Grey theme (white bg sections like Services) ── */
+  &--grey {
+    background-color: #f0f0f0;
+    border: 1px solid #e2e2e2;
+    color: $secondary-color;
+  }
+
+  /* ── Dark theme (banner / dark bg sections) ── */
+  &--dark {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  /* ── Alignment ── */
+  &--left {
+    // default: stays inline (left-aligned)
+  }
+
+  &--center {
+    // keep inline-flex, center via parent text-align or margin
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

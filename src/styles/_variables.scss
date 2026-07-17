@@ -1,0 +1,36 @@
+$primary-color: #e53935; // Red used in the image
+$secondary-color: #1a2332; // Dark navy/blue
+$text-color: #555555;
+$bg-color: #f9f9f9;
+$white: #ffffff;
+$light-gray: #e0e0e0;
+
+// Typography
+$font-family-base: 'Inter', sans-serif; // Or we can use next/font in layout
+$h1-size: 3rem;
+$h2-size: 2.5rem;
+$h3-size: 1.5rem;
+
+// Layout
+$container-width: 1200px;
+$padding-section: 80px 20px;
+$border-radius: 12px;
+
+// Mixins
+@mixin container {
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
