@@ -1,0 +1,106 @@
+{
+  "title": "Education & Skills",
+  "slug": "education",
+  "seo": {
+    "title": "Education & Skills | Guiding Light Trust",
+    "description": "Learn about our Education & Skills programs aimed at empowering youth and building a knowledgeable future.",
+    "keywords": "education, skills, youth empowerment, guiding light trust"
+  },
+  "banner": {
+    "heading": "Education & Skills",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Education & Skills"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "grey",
+        "image": "/images/program-1.jpg",
+        "heading": "Empowering the Next Generation",
+        "content": "<p>Education is the cornerstone of sustainable development. Our programs are designed to provide access to quality education for underprivileged children.</p><p>We focus on foundational learning, digital literacy, and holistic development to ensure every child has the opportunity to succeed.</p>",
+        "buttons": [
+          {
+            "label": "Support Our Schools",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "white",
+        "image": "/images/volunteer-skills-image.jpg",
+        "heading": "Vocational Skill Building",
+        "content": "<p>Beyond basic education, we equip youth and young adults with practical vocational skills. From computer training to tailoring, our skill centers provide hands-on experience.</p><p>These programs directly translate to employment opportunities, breaking the cycle of poverty and fostering financial independence.</p>",
+        "buttons": [
+          {
+            "label": "Become a Mentor",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our educational initiatives",
+        "items": [
+          {
+            "id": 1,
+            "question": "What age groups do you support?",
+            "answer": "We support children from primary school age up to young adults seeking vocational training."
+          },
+          {
+            "id": 2,
+            "question": "How can I sponsor a child's education?",
+            "answer": "You can sponsor a child through our monthly giving program which covers tuition, uniforms, and learning materials."
+          },
+          {
+            "id": 3,
+            "question": "Where are your training centers located?",
+            "answer": "Our training centers are located across several rural and urban communities. Please contact us for specific locations."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Help Us Build a Brighter Future",
+        "text": "Your contribution can transform a life through education. Join us in making a lasting impact.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          },
+          {
+            "label": "Volunteer With Us",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    }
+  ]
+}

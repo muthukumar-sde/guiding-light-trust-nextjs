@@ -12,7 +12,7 @@ export default function Stats({ data }) {
         <div className="stats-box">
           <Row className="g-4 g-lg-5">
             {data.map((stat) => (
-              <Col key={stat.id} lg={4} md={6}>
+              <Col key={stat.id} md={4} xs={12}>
                 <div className="stats-item">
                   <div className="stats-item__icon">
                     {iconMap[stat.icon]}

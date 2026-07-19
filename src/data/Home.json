@@ -10,36 +10,15 @@
     "description": "Every act of kindness creates a ripple of hope. Your donation can change someone's life, bringing smiles, opportunities, and a brighter future to those in need.",
     "button": {
       "text": "Donate Now",
-      "href": "/donate"
+      "href": "/contact"
     }
   },
   "modules": [
     {
-      "type": "about",
+      "type": "intro-content",
       "data": {
-        "images": [
-          "/images/our-causes-image-1.jpg",
-          "/images/our-causes-image-2.jpg"
-        ],
-        "badge": "About Our Charity",
-        "heading": "Bringing hope and support to those in need",
-        "description": "We are a non-profit organization dedicated to improving lives through meaningful support and sustainable initiatives. Our focus is on providing access to education,",
-        "features": [
-          {
-            "icon": "MdOutlineVisibility",
-            "title": "Our Mission",
-            "description": "Our mission is to provide high-quality, and patient-centered healthcare services"
-          },
-          {
-            "icon": "MdOutlineRocketLaunch",
-            "title": "Our Vision",
-            "description": "Our vision is to become a trusted and leading healthcare provider known for excellence,"
-          }
-        ],
-        "button": {
-          "text": "Learn More About",
-          "href": "#"
-        }
+        "heading": "Welcome to Guiding Light Trust",
+        "content": "We believe in a world where everyone has access to basic needs and opportunities. Our mission is to empower communities through sustainable development, education, and compassionate outreach."
       }
     },
     {
@@ -50,19 +29,29 @@
         "description": "From seamless giving experiences to real-time impact tracking, our core features are built to connect generosity with meaningful results in the communities we serve.",
         "features": [
           {
-            "icon": "MdOutlineSecurity",
-            "title": "Secure & Encrypted Donations",
-            "description": "We use advanced SSL encryption and trusted payment gateways to ensure."
+            "icon": "FaBook",
+            "title": "Education & Skills",
+            "description": "Providing quality education and skill development programs to empower youth and build a knowledgeable future."
           },
           {
-            "icon": "MdOutlineAnalytics",
-            "title": "Real-Time Impact Tracking",
-            "description": "Track how your contributions are making a difference through live campaign."
+            "icon": "FaHeartbeat",
+            "title": "Healthcare & Sanitation",
+            "description": "Ensuring access to essential healthcare services, medical camps, and promoting hygiene and sanitation."
           },
           {
-            "icon": "MdOutlineSupport",
-            "title": "Multi-Cause Support",
-            "description": "Choose from a variety of verify programs include education, healthcare, etc."
+            "icon": "FaLeaf",
+            "title": "Environmental Sustainability",
+            "description": "Promoting green initiatives, tree planting, and sustainable practices to protect our environment."
+          },
+          {
+            "icon": "FaHandsHelping",
+            "title": "Livelihood Enhancement",
+            "description": "Creating opportunities for sustainable income generation through vocational training and microfinance."
+          },
+          {
+            "icon": "FaUsers",
+            "title": "Empowerment of Persons",
+            "description": "Advocating for the rights of marginalized groups and providing support systems to help them thrive."
           }
         ]
       }
@@ -92,91 +81,68 @@
           "description": "Provided with school supplies, scholarships, and access to quality."
         }
       ]
-    },
+    }, 
     {
-      "type": "services",
+      "type": "trusted-by",
       "data": {
-        "badge": "Our Services",
-        "heading": "Dedicated services to help and empower every life",
-        "items": [
+        "heading": "Trusted by 50+ Organizations",
+        "logos": [
           {
-            "id": 1,
-            "title": "Education Support",
-            "description": "We provide access to quality education for underprivileged children through scholarships,",
-            "icon": "MdOutlineSchool",
-            "image": "/images/program-1.jpg",
-            "link": "/services/education-support"
+            "name": "UNICEF"
           },
           {
-            "id": 2,
-            "title": "Healthcare Assistance",
-            "description": "Our healthcare initiatives include medical camps, emergency treatments, and access",
-            "icon": "MdOutlineMedicalServices",
-            "image": "/images/program-2.jpg",
-            "link": "/services/healthcare-assistance"
+            "name": "Red Cross"
           },
           {
-            "id": 3,
-            "title": "Food & Hunger Relief",
-            "description": "We organize food distribution drives and meal programs to ensure that no one goes",
-            "icon": "MdOutlineFoodBank",
-            "image": "/images/program-3.jpg",
-            "link": "/services/food-hunger-relief"
+            "name": "WHO"
+          },
+          {
+            "name": "Tata Trusts"
+          },
+          {
+            "name": "Oxfam"
+          },
+          {
+            "name": "World Vision"
+          },
+          {
+            "name": "CARE India"
+          },
+          {
+            "name": "Gates Foundation"
+          },
+          {
+            "name": "Amnesty"
+          },
+          {
+            "name": "Rotary Club"
           }
         ],
-        "tagline": "You will be satisfy with our work. Contact us today",
-        "phone": {
-          "text": "(123) 456 - 789",
-          "href": "tel:123456789"
-        }
-      }
-    },
-    {
-      "type": "faq",
-      "data": {
-        "image": "/images/our-faqs-image.jpg",
-        "badge": "Frequently Asked Questions",
-        "heading": "Your questions answers with transparency & care",
-        "items": [
-          {
-            "id": 1,
-            "question": "Q1. Can I make a recurring monthly donation?",
-            "answer": "Yes, we offer a monthly giving program that allows you to contribute automatically each month and continuously support your chosen cause."
-          },
-          {
-            "id": 2,
-            "question": "Q2. How do I know my donation is being used effectively?",
-            "answer": "We maintain full transparency with regular reports, newsletters, and financial breakdowns available on our website to show exactly how your funds are utilized."
-          },
-          {
-            "id": 3,
-            "question": "Q3. Can I volunteer with your organization?",
-            "answer": "Absolutely! We are always looking for passionate individuals. You can fill out the volunteer application form on our website to get started."
-          },
-          {
-            "id": 4,
-            "question": "Q4. How can I make a donation?",
-            "answer": "You can make a secure online donation through our website using a credit card, PayPal, or bank transfer. We also accept checks by mail."
-          },
-          {
-            "id": 5,
-            "question": "Q5. How do I get updates about the causes I support?",
-            "answer": "By subscribing to our newsletter and following us on social media, you will receive regular updates, stories from the field, and impact reports."
-          }
+        "certifications": [
+          "80G Certified",
+          "12A Registered",
+          "FCRA Compliant",
+          "CSR Compliant"
         ]
       }
     },
     {
-      "type": "contact",
+      "type": "cta",
       "data": {
-        "badge": "Contact Us",
-        "heading": "Growing together to create lasting impact",
-        "description": "From grassroots initiatives to large scale community programs, we continue to grow with one purpose to serve those in need with integrity, compassion.",
-        "image": "/images/contact-info-image.jpg",
-        "phone": "+123 456-789",
-        "email": "info@guidinglighttrust.com",
-        "formHeading": "Get In Touch",
-        "formDescription": "We'd love to hear from you. Whether you have questions, ready to start your journey, our team is here to help."
+        "heading": "Ready to Make a Difference?",
+        "text": "Join our community of passionate individuals and start creating lasting impact today. Together, we can build a better tomorrow.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          },
+          {
+            "label": "Become a Volunteer",
+            "link": "/volunteer",
+            "type": "blue"
+          }
+        ]
       }
     }
   ]

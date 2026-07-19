@@ -1,0 +1,106 @@
+{
+  "title": "Environmental Sustainability",
+  "slug": "environment",
+  "seo": {
+    "title": "Environmental Sustainability | Guiding Light Trust",
+    "description": "Discover our green initiatives and environmental programs aimed at protecting the planet.",
+    "keywords": "environment, sustainability, green energy, tree planting, nature"
+  },
+  "banner": {
+    "heading": "Environmental Sustainability",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Environmental Sustainability"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/program-3.jpg",
+        "heading": "Protecting Our Planet",
+        "content": "<p>A healthy environment is critical to the survival and prosperity of future generations. Our environmental programs focus on aggressive conservation and restoration.</p><p>Through large-scale tree planting drives and community education, we combat deforestation and reduce carbon footprints globally.</p>",
+        "buttons": [
+          {
+            "label": "Sponsor a Tree",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-1.jpg",
+        "heading": "Sustainable Communities",
+        "content": "<p>True sustainability requires systemic change. We work with local communities to implement solar energy solutions, sustainable agriculture, and responsible waste management systems.</p><p>Our goal is to create eco-friendly hubs that thrive without depleting natural resources.</p>",
+        "buttons": [
+          {
+            "label": "Join the Green Team",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our green initiatives",
+        "items": [
+          {
+            "id": 1,
+            "question": "How many trees have you planted?",
+            "answer": "To date, our volunteer network has successfully planted and maintained over 50,000 trees across multiple regions."
+          },
+          {
+            "id": 2,
+            "question": "How can I reduce my carbon footprint?",
+            "answer": "We offer community workshops teaching actionable steps like composting, recycling, and energy conservation. Join us at our next seminar!"
+          },
+          {
+            "id": 3,
+            "question": "Do you accept corporate sponsorships for environmental projects?",
+            "answer": "Yes, we partner with sustainable businesses for large scale clean-up and renewable energy initiatives."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Be a Catalyst for Change",
+        "text": "Every action counts in the fight for a greener planet. Support our environmental programs today.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          },
+          {
+            "label": "Volunteer With Us",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+@use '../../styles/mixins' as *;
+@use '../../styles/variables' as *;
+
+.landing-banner {
+  position: relative;
+  padding: 140px 0 100px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #fff;
+  
+  &__overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  &__content {
+    position: relative;
+    z-index: 1;
+  }
+
+  &__heading {
+    font-size: 48px;
+    font-weight: 800;
+    color: #fff;
+    margin-bottom: 20px;
+
+    @include respond-to(tablet) {
+      font-size: 40px;
+    }
+
+    @include respond-to(mobile) {
+      font-size: 32px;
+    }
+  }
+
+  .breadcrumb {
+    justify-content: center;
+    background: transparent;
+    margin: 0;
+    
+    &-item {
+      font-size: 1.1rem;
+      color: #fff;
+      display: flex;
+      align-items: center;
+
+      &.active {
+        color: $primary-color;
+      }
+      & + .breadcrumb-item::before {
+        color: #fff;
+        content: '/';
+        padding: 0 10px;
+      }
+      a {
+        color: #fff;
+        text-decoration: none;
+        transition: 0.3s;
+        &:hover {
+          color: $primary-color;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "seo": {
+    "title": "Our Services | Guiding Light Trust",
+    "description": "Discover the various services and programs provided by Guiding Light Trust.",
+    "keywords": "services, education, healthcare, environment, livelihood, empowerment"
+  },
+  "banner": {
+    "heading": "Our Services",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "services",
+      "data": {
+        "badge": "What We Do",
+        "heading": "Our Core Services",
+        "items": [
+          {
+            "id": 1,
+            "icon": "FaBook",
+            "title": "Education & Skills",
+            "description": "Providing quality education and skill development programs to empower youth and build a knowledgeable future.",
+            "image": "/images/program-1.jpg"
+          },
+          {
+            "id": 2,
+            "icon": "FaHeartbeat",
+            "title": "Healthcare & Sanitation",
+            "description": "Ensuring access to essential healthcare services, medical camps, and promoting hygiene and sanitation in communities.",
+            "image": "/images/program-2.jpg"
+          },
+          {
+            "id": 3,
+            "icon": "FaLeaf",
+            "title": "Environmental Sustainability",
+            "description": "Promoting green initiatives, tree planting, and sustainable practices to protect and preserve our environment.",
+            "image": "/images/program-3.jpg"
+          },
+          {
+            "id": 4,
+            "icon": "FaHandsHelping",
+            "title": "Livelihood Enhancement",
+            "description": "Creating opportunities for sustainable income generation through vocational training and microfinance support.",
+            "image": "/images/program-4.jpg"
+          },
+          {
+            "id": 5,
+            "icon": "FaUsers",
+            "title": "Empowerment of Persons",
+            "description": "Advocating for the rights of marginalized groups and providing support systems to help them thrive independently.",
+            "image": "/images/program-5.jpg"
+          }
+        ],
+        "tagline": "Have questions about our services? Call us today at",
+        "phone": {
+          "text": "+91 81108 38102",
+          "href": "tel:+918110838102"
+        }
+      }
+    }
+  ]
+}

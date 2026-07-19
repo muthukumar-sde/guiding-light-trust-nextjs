@@ -1,9 +1,12 @@
+'use client';
 import React from 'react';
 import './Banner.scss';
 import { Container, Row, Col } from 'react-bootstrap';
 import Button from '../UI/Button';
 import HeadingBadge from '../UI/HeadingBadge';
 import StaticBanner from './StaticBanner';
+import { motion } from 'framer-motion';
+import { staggerContainer, slideUp } from '@/lib/animations';
 
 export default function Banner({ data }) {
   if (!data) return null;
@@ -18,18 +21,25 @@ export default function Banner({ data }) {
       <Container>
         <Row>
           <Col lg={7} md={10} xs={12}>
-            <div className="banner__content">
-              <HeadingBadge label={data.badge} theme="dark" />
-              <h1 className="banner__heading">
+            <motion.div 
+              className="banner__content"
+              variants={staggerContainer()}
+              initial="hidden"
+              animate="visible"
+            >
+              <motion.div variants={slideUp}>
+                <HeadingBadge label={data.badge} theme="dark" />
+              </motion.div>
+              <motion.h1 variants={slideUp} className="banner__heading">
                 {data.heading}
-              </h1>
-              <p className="banner__desc">
+              </motion.h1>
+              <motion.p variants={slideUp} className="banner__desc">
                 {data.description}
-              </p>
-              <div className="banner__actions">
+              </motion.p>
+              <motion.div variants={slideUp} className="banner__actions">
                 <Button href={data.button.href}>{data.button.text}</Button>
-              </div>
-            </div>
+              </motion.div>
+            </motion.div>
           </Col>
         </Row>
       </Container>

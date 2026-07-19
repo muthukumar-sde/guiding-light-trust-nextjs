@@ -14,7 +14,7 @@
   overflow: hidden;
 
   @include respond-to(tablet) {
-    min-height: 70vh;
+    min-height: 55vh;
   }
 
   @include respond-to(mobile) {

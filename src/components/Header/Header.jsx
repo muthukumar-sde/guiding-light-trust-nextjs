@@ -106,9 +106,16 @@ export default function Header() {
           <Row className="align-items-center">
             <Col md={8} xs={12}>
               <ul className="header-topbar__contact">
-                <li><FaPhoneAlt />&nbsp;{SiteConfig.contact.phone}</li>
-                <li><FaEnvelope />&nbsp;{SiteConfig.contact.email}</li>
-                {/* <li><FaMapMarkerAlt />&nbsp;{SiteConfig.contact.address}</li> */}
+                <li>
+                  <a href={`tel:${SiteConfig.contact.phone.replace(/\\s+/g, '')}`}>
+                    <FaPhoneAlt />&nbsp;{SiteConfig.contact.phone}
+                  </a>
+                </li>
+                <li>
+                  <a href={`mailto:${SiteConfig.contact.email}`}>
+                    <FaEnvelope />&nbsp;{SiteConfig.contact.email}
+                  </a>
+                </li>
               </ul>
             </Col>
             <Col md={4} xs={12} className="d-flex justify-content-md-end justify-content-start mt-2 mt-md-0">
@@ -129,7 +136,10 @@ export default function Header() {
             <div className="header-main__logo">
               <Link href="/">
                 <Image src={SiteConfig.logo} alt={`${SiteConfig.siteName} Logo`} width={44} height={44} style={{ objectFit: 'contain' }} />
-                <span className="header-main__logo-text">{SiteConfig.siteName}</span>
+                <span className="header-main__logo-text">
+                  <span className="brand-highlight">{SiteConfig.siteName.split(' ')[0]}</span>{' '}
+                  <span className="brand-rest">{SiteConfig.siteName.split(' ').slice(1).join(' ')}</span>
+                </span>
               </Link>
             </div>
 
@@ -143,7 +153,7 @@ export default function Header() {
             </nav>
 
             <div className="header-main__actions">
-              <Link href="/donate" className="header-donate-btn header-donate-btn--desktop">
+              <Link href="/contact" className="header-donate-btn header-donate-btn--desktop">
                 Donate Now
               </Link>
 
@@ -174,7 +184,10 @@ export default function Header() {
           <div className="header-main__logo">
             <Link href="/" onClick={closeMenu}>
               <Image src={SiteConfig.logo} alt={`${SiteConfig.siteName} Logo`} width={44} height={44} style={{ objectFit: 'contain' }} />
-              <span className="header-main__logo-text">{SiteConfig.siteName}</span>
+              <span className="header-main__logo-text">
+                <span className="brand-highlight">{SiteConfig.siteName.split(' ')[0]}</span>{' '}
+                <span className="brand-rest">{SiteConfig.siteName.split(' ').slice(1).join(' ')}</span>
+              </span>
             </Link>
           </div>
           <button className="header-drawer__close" onClick={closeMenu} aria-label="Close menu">✕</button>
@@ -186,7 +199,7 @@ export default function Header() {
           ))}
         </ul>
 
-        <Link href="/donate" className="header-donate-btn header-donate-btn--mobile" onClick={closeMenu}>
+        <Link href="/contact" className="header-donate-btn header-donate-btn--mobile" onClick={closeMenu}>
           Donate Now
         </Link>
 

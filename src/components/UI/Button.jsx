@@ -3,7 +3,7 @@ import './Button.scss';
 import { FaArrowRight } from 'react-icons/fa6';
 import Link from 'next/link';
 
-export default function Button({ children, href, onClick }) {
+export default function Button({ children, href, onClick, className = '' }) {
   const content = (
     <>
       <span className="btn__text">{children}</span>
@@ -15,14 +15,14 @@ export default function Button({ children, href, onClick }) {
 
   if (href) {
     return (
-      <Link href={href} className="btn-arrow">
+      <Link href={href} className={`btn-arrow ${className}`}>
         {content}
       </Link>
     );
   }
 
   return (
-    <button onClick={onClick} className="btn-arrow">
+    <button onClick={onClick} className={`btn-arrow ${className}`}>
       {content}
     </button>
   );

@@ -6,6 +6,11 @@ import FAQ from '../FAQ/FAQ';
 import CoreFeatures from '../CoreFeatures/CoreFeatures';
 import ContentBlock from '../ContentBlock/ContentBlock';
 import Contact from '../Contact/Contact';
+import TrustedBy from '../TrustedBy/TrustedBy';
+import CallToAction from '../CallToAction/CallToAction';
+import IntroContent from '../IntroContent/IntroContent';
+import ImageContent from '../ImageContent/ImageContent';
+import MapEmbed from '../MapEmbed/MapEmbed';
 import FadeIn from '../UI/FadeIn';
 
 const componentMap = {
@@ -15,7 +20,12 @@ const componentMap = {
   faq: FAQ,
   'core-features': CoreFeatures,
   'content-block': ContentBlock,
-  contact: Contact
+  contact: Contact,
+  'trusted-by': TrustedBy,
+  'cta': CallToAction,
+  'intro-content': IntroContent,
+  'image-content': ImageContent,
+  'map-embed': MapEmbed
 };
 
 export default function ModuleRender({ modules }) {

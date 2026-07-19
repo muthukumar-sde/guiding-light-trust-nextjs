@@ -1,0 +1,105 @@
+{
+  "title": "Low Cost Houses",
+  "slug": "low-cost-houses",
+  "seo": {
+    "title": "Low Cost Houses | Livelihood | Guiding Light Trust",
+    "description": "Providing affordable and sustainable housing for those in need.",
+    "keywords": "housing, low cost houses, shelter, livelihood"
+  },
+  "banner": {
+    "heading": "Low Cost Houses",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Livelihood",
+        "href": "/services/livelihood"
+      },
+      {
+        "label": "Low Cost Houses"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/program-1.jpg",
+        "heading": "Building Safe Shelters",
+        "content": "<p>A safe, secure home is the foundation of a stable livelihood. Our Low Cost Houses project is dedicated to constructing affordable, sustainable homes for marginalized families living in unsafe conditions.</p>",
+        "buttons": [
+          {
+            "label": "Help Build a Home",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-3.jpg",
+        "heading": "Sustainable Community Architecture",
+        "content": "<p>We do more than just build walls; we build communities. By utilizing locally sourced, eco-friendly materials and training local laborers, our housing projects boost the local economy while providing secure shelter.</p>",
+        "buttons": [
+          {
+            "label": "View Projects",
+            "link": "/about",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our housing projects",
+        "items": [
+          {
+            "id": 1,
+            "question": "How much does one house cost to build?",
+            "answer": "Thanks to our volunteer labor and subsidized materials, a standard family home can be built for under $3,000."
+          },
+          {
+            "id": 2,
+            "question": "Who qualifies for a low-cost house?",
+            "answer": "We prioritize families currently living in structurally unsafe conditions, focusing on widows and disabled heads of household."
+          },
+          {
+            "id": 3,
+            "question": "Are the houses environmentally friendly?",
+            "answer": "Yes, we integrate solar panels and rainwater harvesting systems into every new build."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Give the Gift of Shelter",
+        "text": "Every contribution helps us lay another brick for a family in need.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

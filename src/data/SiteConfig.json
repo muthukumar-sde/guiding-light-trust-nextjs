@@ -2,37 +2,35 @@
   "siteName": "Guiding Light Trust",
   "logo": "/images/logo.png",
   "contact": {
-    "phone": "+1 234 567 890",
+    "phone": "+91 81108 38102",
     "email": "guidinglighttrust@gmail.com",
     "address": "2-32 Mandhi, Krishnapuram Village, Nangamangalam Post, Gudipala Mandal, Chittoor District, Andhra Pradesh, India"
   },
   "social": [
     { "platform": "FaFacebookF", "href": "#" },
     { "platform": "FaXTwitter", "href": "#" },
-    { "platform": "FaInstagram", "href": "#" },
-    { "platform": "FaLinkedinIn", "href": "#" },
-    { "platform": "FaPinterestP", "href": "#" }
+    { "platform": "FaInstagram", "href": "#" }
   ],
   "headerNav": [
     { "label": "Home", "href": "/" },
     {
       "label": "About Us",
-      "href": "#" 
+      "href": "/about" 
     },
     {
       "label": "Services",
-      "href": "#",
+      "href": "/services",
       "children": [
         { "label": "Education and Skill development", "href": "/services/education" },
         { "label": "Healthcare and sanitation", "href": "/services/healthcare" },
-        { "label": "Environmental sustainability", "href": "/services/environmental" },
+        { "label": "Environmental sustainability", "href": "/services/environment" },
         {
           "label": "Livelihood enhancement",
-          "href": "#",
+          "href": "/services/livelihood",
           "children": [
-            { "label": "Women's empowerment", "href": "/services/womens-empowerment" },
-            { "label": "Low cost houses", "href": "/services/low-cost-houses" },
-            { "label": "Creche programme", "href": "/services/creche-programme" }
+            { "label": "Women's empowerment", "href": "/services/livelihood/womens-empowerment" },
+            { "label": "Low cost houses", "href": "/services/livelihood/low-cost-houses" },
+            { "label": "Creche programme", "href": "/services/livelihood/creche-programme" }
           ]
         },
         { "label": "Empowerment of persons", "href": "/services/empowerment" }
@@ -56,21 +54,21 @@
       {
         "title": "Our Services",
         "links": [
-          { "label": "Education & Skills", "href": "#" },
-          { "label": "Healthcare & Sanitation", "href": "#" },
-          { "label": "Environmental Sustainability", "href": "#" },
-          { "label": "Livelihood Enhancement", "href": "#" },
-          { "label": "Empowerment of Persons", "href": "#" }
+          { "label": "Education & Skills", "href": "/services/education" },
+          { "label": "Healthcare & Sanitation", "href": "/services/healthcare" },
+          { "label": "Environmental Sustainability", "href": "/services/environment" },
+          { "label": "Livelihood Enhancement", "href": "/services/livelihood" },
+          { "label": "Empowerment of Persons", "href": "/services/empowerment" }
         ]
       },
       {
         "title": "Support",
         "links": [
-          { "label": "Help Center", "href": "#" },
+          { "label": "Help Center", "href": "/help-center" },
           { "label": "Terms & Conditions", "href": "/terms" },
-          { "label": "Privacy Policy", "href": "#" },
-          { "label": "Donation Policy", "href": "#" },
-          { "label": "Disclaimer", "href": "#" }
+          { "label": "Privacy Policy", "href": "/privacy-policy" },
+          { "label": "Donation Policy", "href": "/donation-policy" },
+          { "label": "Disclaimer", "href": "/disclaimer" }
         ]
       }
     ],

@@ -1,4 +1,6 @@
 {
+  "title": "Terms & Conditions",
+  "slug": "terms",
   "seo": {
     "title": "Terms and Conditions | Guiding Light Trust",
     "description": "Terms and conditions for Guiding Light Trust"
@@ -6,10 +8,11 @@
   "banner": {
     "layout": "static",
     "heading": "Terms & Conditions",
+    "image": "/images/page-header-bg.jpg",
     "breadcrumbs": [
       {
         "label": "Home",
-        "link": "/"
+        "href": "/"
       },
       {
         "label": "Terms & Conditions"

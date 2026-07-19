@@ -1,0 +1,30 @@
+{
+  "title": "Help Center",
+  "slug": "help-center",
+  "seo": {
+    "title": "Help Center | Guiding Light Trust",
+    "description": "Get help and find answers to common questions regarding Guiding Light Trust."
+  },
+  "banner": {
+    "layout": "static",
+    "heading": "Help Center",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Help Center"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "content-block",
+      "data": {
+        "content": "<h2>How Can We Help You?</h2><p>Welcome to the Guiding Light Trust Help Center. We are dedicated to ensuring you have a seamless experience interacting with our organization, whether you are a donor, volunteer, or seeking assistance.</p><h3>Donation Inquiries</h3><p>If you have questions regarding a recent donation, tax receipts, or setting up a recurring contribution, please reach out to our finance department at <strong>donations@guidinglighttrust.org</strong>.</p><h3>Volunteering</h3><p>Interested in joining our team on the ground? Please review our volunteer FAQ on the About page. If your question is not answered there, contact our volunteer coordinator directly.</p><h3>Program Support</h3><p>If you or your community requires assistance from one of our programs (Healthcare, Environment, Livelihood), please submit a formal request via our Contact page, and a representative will evaluate your case within 5-7 business days.</p>"
+      }
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "title": "Livelihood Enhancement",
+  "slug": "livelihood",
+  "seo": {
+    "title": "Livelihood Enhancement | Guiding Light Trust",
+    "description": "Empowering individuals through job training, microfinance, and livelihood enhancement programs.",
+    "keywords": "livelihood, jobs, microfinance, financial independence, guiding light trust"
+  },
+  "banner": {
+    "heading": "Livelihood Enhancement",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Livelihood Enhancement"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/program-4.jpg",
+        "heading": "Fostering Financial Independence",
+        "content": "<p>Breaking the cycle of poverty starts with sustainable income generation. We empower marginalized individuals with the skills and resources they need to become financially independent.</p><p>Our programs include small business mentorship, agricultural training, and vocational workshops tailored to local economic needs.</p>",
+        "buttons": [
+          {
+            "label": "Empower an Entrepreneur",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-2.jpg",
+        "heading": "Microfinance and Support",
+        "content": "<p>Access to capital is often the biggest barrier to success. We facilitate microfinance loans and create supportive self-help groups for women and young entrepreneurs.</p><p>By providing seed funding without predatory interest rates, we help launch sustainable local businesses that uplift entire communities.</p>",
+        "buttons": [
+          {
+            "label": "Learn More",
+            "link": "/about",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our livelihood programs",
+        "items": [
+          {
+            "id": 1,
+            "question": "What kind of vocational training do you offer?",
+            "answer": "We offer training in tailoring, computer literacy, basic accounting, and sustainable agriculture techniques."
+          },
+          {
+            "id": 2,
+            "question": "How do your microfinance programs work?",
+            "answer": "We provide low-to-zero interest seed loans to individuals who have successfully completed our business mentorship program."
+          },
+          {
+            "id": 3,
+            "question": "Who is eligible for livelihood enhancement?",
+            "answer": "Our focus is primarily on single mothers, widows, and unemployed youth from marginalized economic backgrounds."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Help Spark Economic Growth",
+        "text": "Your support can provide the vital seed funding needed to start a business and change a family's trajectory forever.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          },
+          {
+            "label": "Volunteer With Us",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    }
+  ]
+}

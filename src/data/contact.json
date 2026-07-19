@@ -1,0 +1,44 @@
+{
+  "title": "Contact Us",
+  "slug": "contact",
+  "seo": {
+    "title": "Contact Us | Guiding Light Trust",
+    "description": "Get in touch with Guiding Light Trust. We'd love to hear from you and answer any questions you may have.",
+    "keywords": "contact, get in touch, guiding light trust, reach out, non-profit contact"
+  },
+  "banner": {
+    "heading": "Contact Us",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Contact Us"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "contact",
+      "data": {
+        "badge": "Contact Us",
+        "heading": "We'd love to hear from you",
+        "description": "Whether you have a question about programs, donations, or volunteer opportunities, our team is ready to answer all your questions.",
+        "address": "2-32 Mandhi, Krishnapuram Village, Nangamangalam Post, Gudipala Mandal, Chittoor District, Andhra Pradesh, India",
+        "phone": "+91 81108 38102",
+        "email": "guidinglighttrust@gmail.com",
+        "whatsapp": "+91 81108 38102",
+        "formHeading": "Send us a Message",
+        "formDescription": "Fill out the form below and we will get back to you as soon as possible."
+      }
+    },
+    {
+      "type": "map-embed",
+      "data": {
+        "mapUrl": "https://maps.google.com/maps?q=13.032857,79.184925&z=17&output=embed"
+      }
+    }
+  ]
+}

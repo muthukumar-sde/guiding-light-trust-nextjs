@@ -1,0 +1,30 @@
+{
+  "title": "Privacy Policy",
+  "slug": "privacy-policy",
+  "seo": {
+    "title": "Privacy Policy | Guiding Light Trust",
+    "description": "Privacy policy outlining how Guiding Light Trust handles your data."
+  },
+  "banner": {
+    "layout": "static",
+    "heading": "Privacy Policy",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Privacy Policy"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "content-block",
+      "data": {
+        "content": "<h2>1. Introduction</h2><p>Guiding Light Trust is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.</p><h2>2. Information We Collect</h2><p>We may collect personal information that you voluntarily provide to us when expressing an interest in obtaining information about us or our services, when making a donation, or otherwise contacting us. The personal information we collect may include names, email addresses, phone numbers, and payment details (processed securely via our third-party payment gateway).</p><h2>3. How We Use Your Information</h2><p>We use the information we collect to facilitate account creation, fulfill and manage donations, send administrative information, and deliver targeted community impact updates.</p><h2>4. Sharing Your Information</h2><p>We do not sell, rent, or trade your personal information to third parties. We may share information with trusted third-party service providers who assist us in operating our website and conducting our business, so long as those parties agree to keep this information confidential.</p><h2>5. Data Security</h2><p>We implement a variety of security measures to maintain the safety of your personal information. However, please also remember that we cannot guarantee that the internet itself is 100% secure.</p>"
+      }
+    }
+  ]
+}

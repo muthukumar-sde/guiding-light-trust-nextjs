@@ -1,0 +1,105 @@
+{
+  "title": "Creche Programme",
+  "slug": "creche-programme",
+  "seo": {
+    "title": "Creche Programme | Livelihood | Guiding Light Trust",
+    "description": "Providing safe childcare for working parents.",
+    "keywords": "creche, childcare, livelihood, support"
+  },
+  "banner": {
+    "heading": "Creche Programme",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Livelihood",
+        "href": "/services/livelihood"
+      },
+      {
+        "label": "Creche Programme"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/program-2.jpg",
+        "heading": "Safe Childcare for Working Parents",
+        "content": "<p>A major barrier to employment for many parents in marginalized communities is the lack of affordable, safe childcare. Our Creche Programme provides a nurturing, educational environment for children while their parents work to secure their livelihood.</p>",
+        "buttons": [
+          {
+            "label": "Sponsor a Child's Care",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-4.jpg",
+        "heading": "Early Childhood Education",
+        "content": "<p>More than just a day-care, our creches provide foundational early childhood education. We ensure every child receives nutritious meals, basic healthcare monitoring, and cognitive developmental activities.</p>",
+        "buttons": [
+          {
+            "label": "Volunteer With Kids",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our creche programme",
+        "items": [
+          {
+            "id": 1,
+            "question": "What ages of children do you accept?",
+            "answer": "We accept children from 6 months to 5 years old, before they are eligible for primary school."
+          },
+          {
+            "id": 2,
+            "question": "Are the creches free for parents?",
+            "answer": "Yes, our creches are 100% free for parents who fall below the poverty line, allowing them to save their entire income."
+          },
+          {
+            "id": 3,
+            "question": "What meals are provided?",
+            "answer": "We provide a fortified breakfast, a hot lunch, and an afternoon snack to ensure complete nutritional support."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Support Working Families",
+        "text": "Your donation ensures children are safe and learning while their parents build a brighter future.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}

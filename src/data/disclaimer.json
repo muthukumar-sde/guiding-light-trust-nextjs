@@ -1,0 +1,30 @@
+{
+  "title": "Disclaimer",
+  "slug": "disclaimer",
+  "seo": {
+    "title": "Disclaimer | Guiding Light Trust",
+    "description": "Legal disclaimer for the Guiding Light Trust website."
+  },
+  "banner": {
+    "layout": "static",
+    "heading": "Disclaimer",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Disclaimer"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "content-block",
+      "data": {
+        "content": "<h2>1. General Information</h2><p>The information provided by Guiding Light Trust on this website is for general informational purposes only. All information on the site is provided in good faith, however, we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the site.</p><h2>2. External Links</h2><p>The site may contain (or you may be sent through the site) links to other websites or content belonging to or originating from third parties. Such external links are not investigated, monitored, or checked for accuracy, adequacy, validity, reliability, availability or completeness by us.</p><h2>3. Medical Disclaimer</h2><p>The site cannot and does not contain medical/health advice. The medical/health information regarding our medical camps and healthcare initiatives is provided for general informational and educational purposes only and is not a substitute for professional advice. Accordingly, before taking any actions based upon such information, we encourage you to consult with the appropriate professionals.</p><h2>4. Financial Disclaimer</h2><p>Any statements made on our website concerning potential donor tax benefits should not be construed as financial or legal advice. Please consult with your personal tax advisor or accountant regarding the specific tax implications of your donation.</p>"
+      }
+    }
+  ]
+}

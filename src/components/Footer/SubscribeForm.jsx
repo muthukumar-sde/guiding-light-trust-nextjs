@@ -1,16 +1,33 @@
 'use client';
 
 import React, { useState } from 'react';
+import { useForm } from 'react-hook-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import * as z from 'zod';
 import { FaArrowRight, FaCheckCircle } from 'react-icons/fa';
 
+const subscribeSchema = z.object({
+  email: z.string().email('Please enter a valid email address'),
+});
+
 export default function SubscribeForm({ subscribeText }) {
-  const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState('');
   const [error, setError] = useState('');
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm({
+    resolver: zodResolver(subscribeSchema),
+    defaultValues: {
+      email: '',
+    },
+  });
+
+  const onSubmit = async (data) => {
     setLoading(true);
     setSuccess('');
     setError('');
@@ -19,16 +36,16 @@ export default function SubscribeForm({ subscribeText }) {
       const res = await fetch('/api/form_submission', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email: data.email, formName: 'newsletter' }),
       });
 
-      const data = await res.json();
+      const result = await res.json();
 
       if (!res.ok) {
-        setError(data.error || 'Something went wrong.');
+        setError(result.error || 'Something went wrong.');
       } else {
-        setSuccess(data.message);
-        setEmail('');
+        setSuccess(result.message);
+        reset();
       }
     } catch {
       setError('Network error. Please try again.');
@@ -47,20 +64,20 @@ export default function SubscribeForm({ subscribeText }) {
           <span>{success}</span>
         </div>
       ) : (
-        <form className="footer-subscribe-form" onSubmit={handleSubmit}>
+        <form className="footer-subscribe-form" onSubmit={handleSubmit(onSubmit)}>
           <div className="footer-subscribe-form__inner">
             <input
-              type="email"
+              type="text"
               placeholder="Enter Email Address"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              required
+              {...register('email')}
               disabled={loading}
+              className={errors.email ? 'footer-subscribe-form__input--error' : ''}
             />
             <button type="submit" aria-label="Subscribe" disabled={loading}>
               {loading ? '...' : <FaArrowRight />}
             </button>
           </div>
+          {errors.email && <p className="footer-subscribe-error">{errors.email.message}</p>}
           {error && <p className="footer-subscribe-error">{error}</p>}
         </form>
       )}

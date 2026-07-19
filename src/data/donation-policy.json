@@ -1,0 +1,30 @@
+{
+  "title": "Donation Policy",
+  "slug": "donation-policy",
+  "seo": {
+    "title": "Donation Policy | Guiding Light Trust",
+    "description": "Learn how Guiding Light Trust handles, processes, and allocates donations."
+  },
+  "banner": {
+    "layout": "static",
+    "heading": "Donation Policy",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Donation Policy"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "content-block",
+      "data": {
+        "content": "<h2>1. Transparency and Allocation</h2><p>Guiding Light Trust is committed to the highest standards of financial transparency. We pledge that a minimum of 85% of all received donations go directly to funding our community projects. The remaining 15% is allocated to essential administrative and operational costs required to sustain our organization.</p><h2>2. Tax Deductibility</h2><p>As a registered non-profit organization, all donations made to Guiding Light Trust are tax-deductible to the full extent of the law. You will receive an automated electronic receipt for your records immediately following your transaction.</p><h2>3. Refund Policy</h2><p>We are incredibly grateful for your financial support. If you made an error in making your donation or change your mind about contributing to our organization, please contact us within 14 days, and we will process a full refund to the original payment method.</p><h2>4. Recurring Donations</h2><p>If you choose to set up a monthly recurring donation, you may cancel it at any time through our online portal or by contacting our support team. Cancellations must be made at least 48 hours prior to the next billing cycle to prevent a charge.</p>"
+      }
+    }
+  ]
+}

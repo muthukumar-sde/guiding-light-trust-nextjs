@@ -1,0 +1,106 @@
+{
+  "title": "Healthcare & Sanitation",
+  "slug": "healthcare",
+  "seo": {
+    "title": "Healthcare & Sanitation | Guiding Light Trust",
+    "description": "Learn about our healthcare programs and sanitation initiatives ensuring community well-being.",
+    "keywords": "healthcare, sanitation, medical camps, hygiene, guiding light trust"
+  },
+  "banner": {
+    "heading": "Healthcare & Sanitation",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Healthcare & Sanitation"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/program-2.jpg",
+        "heading": "Accessible Healthcare for All",
+        "content": "<p>Good health is a fundamental human right. Our healthcare initiatives focus on bringing vital medical services to remote and underserved communities.</p><p>We organize regular medical camps, provide essential medicines, and offer free health check-ups to those who need it most.</p>",
+        "buttons": [
+          {
+            "label": "Support Our Clinics",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-2.jpg",
+        "heading": "Hygiene and Sanitation",
+        "content": "<p>Preventable diseases take a heavy toll on communities without access to proper sanitation. We build clean water facilities and educate communities on crucial hygiene practices.</p><p>By ensuring access to clean water and safe sanitation, we significantly reduce illness and improve overall quality of life.</p>",
+        "buttons": [
+          {
+            "label": "Volunteer With Us",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our health initiatives",
+        "items": [
+          {
+            "id": 1,
+            "question": "How often do you run medical camps?",
+            "answer": "We run comprehensive medical camps bi-monthly in various rural communities depending on urgent needs and available funding."
+          },
+          {
+            "id": 2,
+            "question": "Can medical professionals volunteer?",
+            "answer": "Absolutely! We heavily rely on volunteer doctors, nurses, and medical students to staff our health camps."
+          },
+          {
+            "id": 3,
+            "question": "What sanitation facilities do you build?",
+            "answer": "We primarily focus on community wells, water purification systems, and public restroom facilities in high-density areas."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Help Us Save Lives",
+        "text": "Your donation can provide life-saving medicine or clean water to a family in need. Join our mission today.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          },
+          {
+            "label": "Get Involved",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    }
+  ]
+}

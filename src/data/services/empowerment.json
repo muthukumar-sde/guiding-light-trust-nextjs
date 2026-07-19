@@ -1,0 +1,106 @@
+{
+  "title": "Empowerment of Persons",
+  "slug": "empowerment",
+  "seo": {
+    "title": "Empowerment of Persons | Guiding Light Trust",
+    "description": "Advocating for the rights of marginalized groups and providing support systems to help them thrive.",
+    "keywords": "empowerment, human rights, disabled support, community leadership"
+  },
+  "banner": {
+    "heading": "Empowerment of Persons",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Empowerment of Persons"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/program-5.jpg",
+        "heading": "Championing Human Rights",
+        "content": "<p>A truly equitable society is one where every individual has a voice. Our empowerment programs focus on advocating for the rights and dignity of marginalized and vulnerable groups.</p><p>We provide legal support, awareness campaigns, and community advocacy to ensure everyone is treated with respect and fairness.</p>",
+        "buttons": [
+          {
+            "label": "Support Our Advocacy",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-1.jpg",
+        "heading": "Support for the Differently-Abled",
+        "content": "<p>We actively work to break down barriers for persons with disabilities. From providing mobility aids to advocating for accessible infrastructure, we ensure no one is left behind.</p><p>Our specialized support programs empower individuals to live independently and participate fully in society.</p>",
+        "buttons": [
+          {
+            "label": "Volunteer With Us",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our empowerment programs",
+        "items": [
+          {
+            "id": 1,
+            "question": "Which marginalized groups do you assist?",
+            "answer": "We assist ethnic minorities, persons with disabilities, women facing domestic hardship, and elderly individuals lacking support."
+          },
+          {
+            "id": 2,
+            "question": "Do you provide direct legal aid?",
+            "answer": "We partner with pro-bono lawyers and civil rights organizations to provide essential legal guidance and representation."
+          },
+          {
+            "id": 3,
+            "question": "How can I get involved in advocacy?",
+            "answer": "You can join our community leadership workshops and participate in local awareness campaigns!"
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Stand Up for What's Right",
+        "text": "Your voice and your contribution can help secure the fundamental rights of those who cannot fight for themselves.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          },
+          {
+            "label": "Get Involved",
+            "link": "/volunteer",
+            "type": "outline"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Women's Empowerment",
+  "slug": "womens-empowerment",
+  "seo": {
+    "title": "Women's Empowerment | Livelihood | Guiding Light Trust",
+    "description": "Empowering women through dedicated livelihood programs.",
+    "keywords": "womens empowerment, livelihood, support"
+  },
+  "banner": {
+    "heading": "Women's Empowerment",
+    "image": "/images/page-header-bg.jpg",
+    "breadcrumbs": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Services",
+        "href": "/services"
+      },
+      {
+        "label": "Livelihood",
+        "href": "/services/livelihood"
+      },
+      {
+        "label": "Women's Empowerment"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "right",
+        "backgroundColor": "white",
+        "image": "/images/gallery-2.jpg",
+        "heading": "Empowering Women for a Better Tomorrow",
+        "content": "<p>When women are empowered, entire communities thrive. Our targeted women's empowerment programs focus on giving women the tools, education, and financial independence they need to succeed.</p>",
+        "buttons": [
+          {
+            "label": "Support This Cause",
+            "link": "/contact",
+            "type": "primary"
+          }
+        ]
+      }
+    },
+    {
+      "type": "image-content",
+      "data": {
+        "imagePosition": "left",
+        "backgroundColor": "grey",
+        "image": "/images/gallery-1.jpg",
+        "heading": "Building Leadership & Independence",
+        "content": "<p>Through skill development workshops and mentorship, we help women discover their inner potential. From starting small businesses to leading community initiatives, our programs are a catalyst for change.</p>",
+        "buttons": [
+          {
+            "label": "Learn More",
+            "link": "/about",
+            "type": "outline"
+          }
+        ]
+      }
+    },
+    {
+      "type": "faq",
+      "data": {
+        "image": "/images/faq-image-silver.jpg",
+        "badge": "Common Questions",
+        "heading": "Learn more about our women's programs",
+        "items": [
+          {
+            "id": 1,
+            "question": "What kind of skill training do you provide?",
+            "answer": "We provide training in tailoring, computer literacy, accounting, and leadership development."
+          },
+          {
+            "id": 2,
+            "question": "How do these programs foster independence?",
+            "answer": "By equipping women with vocational skills and microfinance support, they can start their own businesses and become financially self-reliant."
+          },
+          {
+            "id": 3,
+            "question": "Can I volunteer as a mentor?",
+            "answer": "Yes! We are always looking for experienced professionals to mentor women in our community."
+          }
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "data": {
+        "heading": "Make a Difference Today",
+        "text": "Help us continue to support and uplift women in our communities.",
+        "buttons": [
+          {
+            "label": "Donate Now",
+            "link": "/contact",
+            "type": "secondary"
+          }
+        ]
+      }
+    }
+  ]
+}
