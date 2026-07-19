@@ -37,10 +37,16 @@ export default function ContactForm({ data }) {
   const onSubmit = async (formData) => {
     setStatus('loading');
     try {
-      const res = await fetch('/api/contact', {
+      const res = await fetch('/api/form_submission', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          formName: 'contact',
+          name: `${formData.firstName} ${formData.lastName}`.trim(),
+          email: formData.email,
+          phone: formData.phone,
+          message: formData.message,
+        }),
       });
       if (res.ok) {
         setStatus('success');

@@ -121,6 +121,9 @@ export default async function AdminDashboard({ searchParams }) {
             </table>
           )}
         </div>
+        <footer className="admin-footer" style={{ marginTop: '40px', textAlign: 'center', color: '#888', fontSize: '0.85rem' }}>
+          &copy; {new Date().getFullYear()} Guiding Light Trust Admin. All rights reserved.
+        </footer>
       </main>
     </div>
   );

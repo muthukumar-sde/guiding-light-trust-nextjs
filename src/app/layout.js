@@ -1,8 +1,6 @@
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.scss";
-import Header from '@/components/Header/Header';
-import Footer from '@/components/Footer/Footer';
-import FloatingWhatsApp from '@/components/FloatingWhatsApp/FloatingWhatsApp';
+import SiteWrapper from '@/components/SiteWrapper/SiteWrapper';
 
 export const metadata = {
   title: "Giveon - Charity Next.js",
@@ -13,10 +11,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body suppressHydrationWarning>
-        <Header />
-        {children}
-        <Footer />
-        <FloatingWhatsApp />
+        <SiteWrapper>
+          {children}
+        </SiteWrapper>
       </body>
     </html>
   );
